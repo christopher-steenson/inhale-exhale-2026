@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:00:00.032874+00:00",
+  "generated_at": "2026-12-04T15:40:33.260368+00:00",
   "timezone": "Europe/Dublin",
   "broadcast_start": "09:00",
   "broadcast_end": "21:00",
@@ -14,104 +14,6 @@
         "end": "21:00"
       },
       "events": [
-        {
-          "time": "01:17",
-          "datetime_utc": "2026-12-04T01:17:00+00:00",
-          "type": "inhale",
-          "location": "Cork Harbour",
-          "in_window": false
-        },
-        {
-          "time": "01:25",
-          "datetime_utc": "2026-12-04T01:25:00+00:00",
-          "type": "inhale",
-          "location": "St. George's Channel",
-          "in_window": false
-        },
-        {
-          "time": "01:40",
-          "datetime_utc": "2026-12-04T01:40:00+00:00",
-          "type": "inhale",
-          "location": "Shannon Estuary",
-          "in_window": false
-        },
-        {
-          "time": "01:48",
-          "datetime_utc": "2026-12-04T01:48:00+00:00",
-          "type": "exhale",
-          "location": "North Channel",
-          "in_window": false
-        },
-        {
-          "time": "04:19",
-          "datetime_utc": "2026-12-04T04:19:00+00:00",
-          "type": "exhale",
-          "location": "North Sea",
-          "in_window": false
-        },
-        {
-          "time": "06:58",
-          "datetime_utc": "2026-12-04T06:58:00+00:00",
-          "type": "exhale",
-          "location": "St. George's Channel",
-          "in_window": false
-        },
-        {
-          "time": "07:41",
-          "datetime_utc": "2026-12-04T07:41:00+00:00",
-          "type": "exhale",
-          "location": "Shannon Estuary",
-          "in_window": false
-        },
-        {
-          "time": "07:55",
-          "datetime_utc": "2026-12-04T07:55:00+00:00",
-          "type": "exhale",
-          "location": "Cork Harbour",
-          "in_window": false
-        },
-        {
-          "time": "08:06",
-          "datetime_utc": "2026-12-04T08:06:00+00:00",
-          "type": "inhale",
-          "location": "North Channel",
-          "in_window": false
-        },
-        {
-          "time": "10:45",
-          "datetime_utc": "2026-12-04T10:45:00+00:00",
-          "type": "inhale",
-          "location": "North Sea",
-          "in_window": true
-        },
-        {
-          "time": "13:52",
-          "datetime_utc": "2026-12-04T13:52:00+00:00",
-          "type": "inhale",
-          "location": "Cork Harbour",
-          "in_window": true
-        },
-        {
-          "time": "13:56",
-          "datetime_utc": "2026-12-04T13:56:00+00:00",
-          "type": "inhale",
-          "location": "Shannon Estuary",
-          "in_window": true
-        },
-        {
-          "time": "14:06",
-          "datetime_utc": "2026-12-04T14:06:00+00:00",
-          "type": "exhale",
-          "location": "North Channel",
-          "in_window": true
-        },
-        {
-          "time": "14:19",
-          "datetime_utc": "2026-12-04T14:19:00+00:00",
-          "type": "inhale",
-          "location": "St. George's Channel",
-          "in_window": true
-        },
         {
           "time": "16:38",
           "datetime_utc": "2026-12-04T16:38:00+00:00",
@@ -1205,6 +1107,118 @@
           "datetime_utc": "2026-12-12T01:11:00+00:00",
           "type": "inhale",
           "location": "North Channel",
+          "in_window": false
+        },
+        {
+          "time": "04:12",
+          "datetime_utc": "2026-12-12T04:12:00+00:00",
+          "type": "inhale",
+          "location": "North Sea",
+          "in_window": false
+        },
+        {
+          "time": "06:54",
+          "datetime_utc": "2026-12-12T06:54:00+00:00",
+          "type": "inhale",
+          "location": "Shannon Estuary",
+          "in_window": false
+        },
+        {
+          "time": "07:01",
+          "datetime_utc": "2026-12-12T07:01:00+00:00",
+          "type": "inhale",
+          "location": "Cork Harbour",
+          "in_window": false
+        },
+        {
+          "time": "07:09",
+          "datetime_utc": "2026-12-12T07:09:00+00:00",
+          "type": "exhale",
+          "location": "North Channel",
+          "in_window": false
+        },
+        {
+          "time": "07:30",
+          "datetime_utc": "2026-12-12T07:30:00+00:00",
+          "type": "inhale",
+          "location": "St. George's Channel",
+          "in_window": false
+        },
+        {
+          "time": "09:53",
+          "datetime_utc": "2026-12-12T09:53:00+00:00",
+          "type": "exhale",
+          "location": "North Sea",
+          "in_window": true
+        },
+        {
+          "time": "13:08",
+          "datetime_utc": "2026-12-12T13:08:00+00:00",
+          "type": "exhale",
+          "location": "Shannon Estuary",
+          "in_window": true
+        },
+        {
+          "time": "13:17",
+          "datetime_utc": "2026-12-12T13:17:00+00:00",
+          "type": "exhale",
+          "location": "St. George's Channel",
+          "in_window": true
+        },
+        {
+          "time": "13:21",
+          "datetime_utc": "2026-12-12T13:21:00+00:00",
+          "type": "inhale",
+          "location": "North Channel",
+          "in_window": true
+        },
+        {
+          "time": "13:28",
+          "datetime_utc": "2026-12-12T13:28:00+00:00",
+          "type": "exhale",
+          "location": "Cork Harbour",
+          "in_window": true
+        },
+        {
+          "time": "16:16",
+          "datetime_utc": "2026-12-12T16:16:00+00:00",
+          "type": "inhale",
+          "location": "North Sea",
+          "in_window": true
+        },
+        {
+          "time": "19:16",
+          "datetime_utc": "2026-12-12T19:16:00+00:00",
+          "type": "inhale",
+          "location": "Cork Harbour",
+          "in_window": true
+        },
+        {
+          "time": "19:22",
+          "datetime_utc": "2026-12-12T19:22:00+00:00",
+          "type": "inhale",
+          "location": "Shannon Estuary",
+          "in_window": true
+        },
+        {
+          "time": "19:29",
+          "datetime_utc": "2026-12-12T19:29:00+00:00",
+          "type": "inhale",
+          "location": "St. George's Channel",
+          "in_window": true
+        },
+        {
+          "time": "19:32",
+          "datetime_utc": "2026-12-12T19:32:00+00:00",
+          "type": "exhale",
+          "location": "North Channel",
+          "in_window": true
+        },
+        {
+          "time": "22:23",
+          "datetime_utc": "2026-12-12T22:23:00+00:00",
+          "type": "exhale",
+          "location": "North Sea",
           "in_window": false
         }
       ]
